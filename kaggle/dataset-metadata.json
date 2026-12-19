@@ -1,0 +1,7 @@
+{
+  "title": "DirtySort-TACO: Material Labels and Group-Aware Splits",
+  "id": "REPLACE_USERNAME/dirtysort-taco",
+  "licenses": [{"name": "MIT"}],
+  "keywords": ["waste", "recycling", "computer vision", "object detection", "multilabel"],
+  "description": "A material-level refinement of TACO with collection-batch-aware splits, COCO annotations, metadata, and a CPU baseline."
+}

@@ -1,0 +1,25 @@
+{
+  "images": 1500,
+  "annotations": 4784,
+  "collection_batches": 15,
+  "split_images": {
+    "train": 1029,
+    "test": 289,
+    "validation": 182
+  },
+  "split_batches": {
+    "test": 3,
+    "train": 10,
+    "validation": 2
+  },
+  "label_image_counts": {
+    "glass": 95,
+    "metal": 290,
+    "paper_cardboard": 320,
+    "plastic_flexible": 531,
+    "plastic_foam": 102,
+    "plastic_rigid": 671,
+    "organic": 7,
+    "hazardous_other": 503
+  }
+}

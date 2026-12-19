@@ -1,0 +1,10 @@
+# Core dataset preparation and CPU baseline training.
+# Supported Python versions: 3.10-3.13.
+joblib>=1.4,<2
+numpy>=2.0,<3
+pandas>=2.2,<4
+Pillow>=10.0,<13
+requests>=2.31,<3
+scikit-learn>=1.5,<2
+
+
